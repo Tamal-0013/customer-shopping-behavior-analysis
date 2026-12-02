@@ -64,7 +64,7 @@ A 3-page interactive Power BI report featuring KPI cards, donut/bar/column/area 
 1. **Clone the repository**
    ```bash
    git clone https://github.com/Tamal-0013/project_2.git
-   cd project_2
+   cd customer-shopping-behavior-analysis
    ```
 
 2. **Install Python dependencies**
